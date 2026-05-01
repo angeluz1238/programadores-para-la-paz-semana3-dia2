@@ -1,47 +1,55 @@
 Conceptos básicos de funciones – Semana 3 Día 2
 
-Nombre del estudiante:
+Nombre del estudiante:Angeluz Millan Alvarez
 Fecha:
-Nombre de la rama:
+Nombre de la rama:Angeluz_Millan
 
 Responde con tus propias palabras.
 
 1. ¿Qué es una función en JavaScript?
 
-Respuesta:
+Respuesta: un bloque de codigo reutilizable, se crea una vez y se usa muchas veces 
+para evitar tareas repetidass
 
 2. ¿Para qué sirve organizar instrucciones dentro de una función?
 
-Respuesta:
+Respuesta:sirve para tener el código más ordenado, 
+fácil de entender y evitar escribir lo mismo muchas veces.
 
 3. ¿Qué significa entrada en una función?
 
-Respuesta:
+Respuesta:son los datos o valores que se le envían a la función
+ para que pueda trabajar con ellos.
 
 4. ¿Qué significa proceso en una función?
 
-Respuesta:
+Respuesta:es la acción o las operaciones que la función
+ realiza con los datos que recibe.
 
 5. ¿Qué significa salida en una función?
 
-Respuesta:
+Respuesta:es el resultado final que la función devuelve después de realizar el proceso.
 
 6. ¿Qué hace return en una función?
 
-Respuesta:
+Respuesta:return sirve para devolver un resultado o valor desde la función.
 
 7. ¿Qué hace el comando npm init -y?
 
-Respuesta:
+Respuesta:Sirve para inicializar un proyecto de Node.js
 
 8. ¿Qué archivo se crea al ejecutar npm init -y?
 
-Respuesta:
+Respuesta:package.json
 
 9. ¿Por qué una función puede ayudar a repetir una decisión sin escribir todo de nuevo?
 
-Respuesta:
+Respuesta:porque la función guarda las instrucciones y permite usarlas varias veces
+solo llamándola cuando se necesite.
 
 10. ¿Cómo se relaciona una función con un proceso comunitario claro?
 
-Respuesta:
+Respuesta:igual que en una comunidad donde hay roles definidos (el panadero hace el pan y la tesorera gestiona los fondos), una función tiene una responsabilidad específica.
+ Si el proceso comunitario es claro, cada persona sabe qué entra (recursos), qué hace (trabajo) y qué sale (beneficio común). 
+ De la misma manera, una función recibe información, realiza un proceso y entrega un resultado. Esto ayuda a que todo funcione de manera ordenada, clara y eficiente
+  sin que una sola persona o parte tenga que hacer todo.
